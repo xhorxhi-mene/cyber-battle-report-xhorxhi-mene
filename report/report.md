@@ -106,7 +106,6 @@ Riepilogo cronologico delle sfide affrontate (ordine di risoluzione durante la s
 
 ## 5. Altre attività degne di nota
 
-- **Osservazione positiva lato difesa:** durante i tentativi di bruteforce SSH nel lab di pratica preparatorio, il servizio SSH ha attivato un rate-limiting automatico sulle connessioni fallite ripetute, bloccando `hydra` dopo poche decine di tentativi — comportamento difensivo corretto, degno di nota anche se osservato fuori dall'ambiente di battle vero e proprio.
 - **Interferenza con Windows Defender:** durante la preparazione dei payload PHP (webshell) per la challenge di upload, Windows Defender ha rilevato e bloccato più volte il file (`Trojan:PHP/Chopper!dha`), richiedendo di operare il file solo all'interno del container Kali e di trasferirlo sul target remoto senza farlo transitare/eseguire sul proprio host Windows.
 - **Redteam vs convenienza:** per alcune sfide di crittografia (es. XOR debole) è stato tentato anche l'uso di tool automatici (`xortool`) che però, su ciphertext troppo corti, non hanno fornito un risultato affidabile — risolto con analisi manuale mirata (proprietà `X ⊕ X = 0` sui byte nulli del plaintext noto).
 
